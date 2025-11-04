@@ -1,0 +1,37 @@
+# =======================================
+# Purpose: Ignore common Python/Jupyter/OS files
+# =======================================
+
+# 1. Ignore the Dataset
+# Do not commit data files. Link to the source in your README.
+data/
+*.csv
+*.xls
+*.xlsx
+
+# 2. Ignore Python Virtual Environments
+# These are local to your machine and can be huge.
+venv/
+.venv/
+env/
+.env/
+.virtualenv/
+
+# 3. Ignore Python bytecode and caches
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# 4. Ignore Jupyter Notebook checkpoints
+# These are temporary auto-saves and just add clutter.
+.ipynb_checkpoints/
+
+# 5. Ignore common OS files (macOS, Windows)
+.DS_Store
+Thumbs.db
+.AppleDouble
+
+# 6. Ignore log and environment files
+*.log
+.env
